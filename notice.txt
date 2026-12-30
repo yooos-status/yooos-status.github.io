@@ -1,0 +1,5 @@
+정상
+
+모든 기능이 정상입니다. 문제가 생기면 이곳에 먼저 알려 드리겠습니다.
+
+Everything is working. If something breaks, we will post it here first.
